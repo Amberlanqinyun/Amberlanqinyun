@@ -20,11 +20,11 @@ A silent one-minute film of the whole system: positioning first, then ten agents
 
 Guides on AI search, AI marketing and marketing costs for small businesses in New Zealand and Australia. All guides: [flowai.co.nz/blog](https://www.flowai.co.nz/blog/) · Glossary: [flowai.co.nz/glossary](https://www.flowai.co.nz/glossary/)
 
-<!-- BLOG-POST-LIST:START -->- [How do New Zealand and Australian businesses rank higher in local search and AI answers?](https://www.flowai.co.nz/blog/local-search-ai-answers-nz-australia) 
-- [How do you build a live marketing report with Claude Code?](https://www.flowai.co.nz/blog/live-marketing-report-claude-code) 
-- [n8n, Zapier, Make or Claude Code: which automation tool suits a small business?](https://www.flowai.co.nz/blog/n8n-vs-zapier-vs-make-vs-claude-code) 
-- [How to hire an AI agent developer: questions to ask, red flags and what you should own.](https://www.flowai.co.nz/blog/how-to-hire-an-ai-agent-developer) 
-- [Claude for business or ChatGPT Business: what does each cost a New Zealand team in 2026?](https://www.flowai.co.nz/blog/claude-vs-chatgpt-business-cost-nz) 
+<!-- BLOG-POST-LIST:START -->- [What is an AI marketing agency?](https://www.flowai.co.nz/blog/what-is-an-ai-marketing-agency) 
+- [AI SEO agency: how to choose one for AI search.](https://www.flowai.co.nz/blog/ai-seo-agency) 
+- [AI marketing agency Melbourne: who offers what.](https://www.flowai.co.nz/blog/ai-marketing-agency-melbourne) 
+- [AI marketing agency Brisbane: who offers what.](https://www.flowai.co.nz/blog/ai-marketing-agency-brisbane) 
+- [How do New Zealand and Australian businesses rank higher in local search and AI answers?](https://www.flowai.co.nz/blog/local-search-ai-answers-nz-australia) 
 <!-- BLOG-POST-LIST:END -->
 
 ---
