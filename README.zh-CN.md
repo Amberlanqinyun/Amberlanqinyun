@@ -20,11 +20,11 @@
 
 面向新西兰和澳大利亚中小企业的 AI 搜索、AI 营销与营销成本指南（英文）。全部文章：[flowai.co.nz/blog](https://www.flowai.co.nz/blog/) · 术语表：[flowai.co.nz/glossary](https://www.flowai.co.nz/glossary/)
 
-<!-- BLOG-POST-LIST:START -->- [What is an AI marketing agency?](https://www.flowai.co.nz/blog/what-is-an-ai-marketing-agency) 
+<!-- BLOG-POST-LIST:START -->- [Will AI replace marketing agencies?](https://www.flowai.co.nz/blog/will-ai-replace-marketing-agencies) 
+- [AI marketing agency Sydney: who offers what.](https://www.flowai.co.nz/blog/ai-marketing-agency-sydney) 
+- [What is an AI marketing agency?](https://www.flowai.co.nz/blog/what-is-an-ai-marketing-agency) 
 - [AI SEO agency: how to choose one for AI search.](https://www.flowai.co.nz/blog/ai-seo-agency) 
 - [AI marketing agency Melbourne: who offers what.](https://www.flowai.co.nz/blog/ai-marketing-agency-melbourne) 
-- [AI marketing agency Brisbane: who offers what.](https://www.flowai.co.nz/blog/ai-marketing-agency-brisbane) 
-- [How do New Zealand and Australian businesses rank higher in local search and AI answers?](https://www.flowai.co.nz/blog/local-search-ai-answers-nz-australia) 
 <!-- BLOG-POST-LIST:END -->
 
 ---
